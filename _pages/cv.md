@@ -66,7 +66,7 @@ Leadership and Service
 * Established an alumni-led graduate school application mentorship program for undergraduates at the Cooper Union
 
 
-**Women of Whiting (WoW) at Johns Hopkins University ** | Baltimore, MD
+**Women of Whiting (WoW) at Johns Hopkins University** | Baltimore, MD
 *Executive Board Member* | May 2024-Present
 * Organize events to support female and non-binary graduate students at the Whiting School of Engineering
 
