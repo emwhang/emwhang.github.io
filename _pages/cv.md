@@ -11,7 +11,7 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Biomedical Engineering, Johns Hopkins University, 2028 (expected)
+* Ph.D in Biomedical Engineering, Johns Hopkins University, 2029 (expected)
 * M.Eng. in Electrical Engineering, The Cooper Union for the Advancement of Science and Art, 2023
 * B.Eng. in Electrical Engineering, The Cooper Union for the Advancement of Science and Art, 2023
 
